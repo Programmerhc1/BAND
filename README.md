@@ -1,2 +1,2 @@
 # Note
-# This includes the code for this study. 
+# This includes the code for BAND. 
